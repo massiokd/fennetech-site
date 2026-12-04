@@ -45,7 +45,7 @@ em{font-style:italic;font-weight:500;color:var(--ac)}.mut{color:var(--mut)}
 .js .w>span{transform:translateY(108%);transition:transform .9s var(--e) calc(var(--i)*.055s)}.js .on .w>span,.js .w>span.x{transform:none}
 .js .cl{clip-path:inset(0 0 100% 0);transition:clip-path 1.2s var(--e)}.js .on .cl{clip-path:inset(0)}
 /* header */
-header{position:fixed;top:0;left:0;right:0;z-index:60;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:transform .3s ease;will-change:transform}
+header{position:fixed;top:0;left:0;right:0;z-index:60;background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:transform .3s ease}
 header.hide{transform:translateY(-100%)}
 main{padding-top:64px}
 .hb{display:flex;align-items:center;justify-content:space-between;height:64px;gap:.75rem}
@@ -302,11 +302,11 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
 
 <section id="tarifs" class="sec" style="padding-top:0"><div class="ct">
  <p class="eb" data-i18n="priceEb">L’addition · FenneTech — Menu Digital</p>
- <h2 data-sp data-i18n-html="priceH2">Simple comme <em>un ticket.</em></h2>
+ <h2 data-sp data-i18n-html="priceH2">Des prix clairs, <em>sans surprise.</em></h2>
  <ul class="lst rv" style="max-width:30rem"><li><b data-i18n="trialLine">Essai gratuit, 14 jours · Tout inclus</b><i></i><u>0 DZD</u></li></ul>
  <p class="vpill rv" data-i18n="priceValue">Tarif direct sans intermédiaire · Jusqu’à 2× plus accessible que les solutions classiques</p>
  <div class="tks" id="tks"></div>
- <p class="pfoot rv" data-i18n="priceFoot">Soit moins de 25 DZD par jour — amorti dès votre premier client. Aucune commission sur vos ventes.</p>
+ <p class="pfoot rv" data-i18n="priceFoot">Soit moins de 28 DZD par jour — amorti dès votre premier client. Aucune commission sur vos ventes.</p>
  <p class="ppay rv" data-i18n="pricePay">Paiement facile : carte Edahabia en ligne, virement RIB (BaridiMob) ou versement CCP — toutes les coordonnées sont dans l’onglet Abonnement de votre espace.</p>
 </div></section>
 
@@ -330,7 +330,7 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
 <footer><div class="ct"><div class="fg">
  <div><img src="FenneTechLogo.png" alt="FenneTech" width="140" height="40" onerror="this.outerHTML='<b style=&quot;font-size:1.4rem;display:block;margin-bottom:1rem&quot;>FenneTech</b>'">
   <p style="max-width:24rem;opacity:.8" data-i18n-html="footDesc">L’innovation digitale au service des entreprises algériennes. <b>FenneTech — Menu Digital</b> est notre solution pour digitaliser la restauration en Algérie.</p>
-  <p style="margin-top:1.2rem"><a href="https://wa.me/213559322518" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg> WhatsApp</a> &nbsp; <a href="mailto:massiokd@gmail.com"><svg class="i"><use href="#mail"/></svg> Email</a></p></div>
+  <p style="margin-top:1.2rem"><a href="https://wa.me/213559322518" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg> WhatsApp</a> &nbsp; <a href="mailto:contact@fennetech.com"><svg class="i"><use href="#mail"/></svg> Email</a></p></div>
  <div><h4 data-i18n="footProd">Produit</h4><ul><li><a href="#gestes" data-i18n="footGestes">Trois gestes</a></li><li><a href="#tarifs" data-i18n="navPrice">Tarifs</a></li><li><a href="https://menu.fennetech.com/menu.php?slug=le-comptoir-algerien" target="_blank" rel="noopener" data-i18n="heroBtn2">Voir une démo</a></li></ul></div>
  <div><h4 data-i18n="footAcc">Accès</h4><ul><li><a href="https://menu.fennetech.com/register.php" data-i18n="footReg">Créer un compte</a></li><li><a href="https://menu.fennetech.com/login.php" data-i18n="footLog">Espace Gérant</a></li><li><a href="https://menu.fennetech.com/forgot_password.php" data-i18n="footPwd">Mot de passe oublié</a></li></ul></div>
 </div><div class="cp"><span data-i18n="footCopy">&copy; 2026 FenneTech. Tous droits réservés.</span><span><span data-i18n="footMade">Conçu avec soin en Algérie</span> <svg class="flag"><use href="#flagdz"/></svg></span></div></div></footer>
@@ -389,17 +389,17 @@ const I18N={
   dl:[["Modifier un prix","1 clic"],["Plat épuisé","1 clic"],["Photos des plats","incluses"],["Thèmes de couleurs","12"],["Styles d’écriture","4"],["QR Code avec votre logo","inclus"],["Nombre de clients qui scannent","en direct"],["Recherche pour vos clients","incluse"],["Ordre des plats","à votre goût"],["Icône sur l’écran d’accueil","incluse"],["Support WhatsApp","équipe algérienne"]],
   matchEb:"Le match",matchH2:"Papier <em>vs</em> FenneTech",
   matchHdr:["","Menu papier","FenneTech"],
-  matchRows:[["Changer un prix","Tout réimprimer","1 clic, instantané"],["Plat épuisé","Barrer à la main","1 clic"],["Coût","Récurrent à chaque impression","Dès 700 DZD/mois"],["Options incluses","Suppléments facturés ailleurs","100 % tout inclus dès la 1re formule"],["Photos des plats","Rarement, très cher","Incluses"],["Statistiques","Aucune","Clients qui scannent, en direct"],["Hygiène","Manipulé par tous","Sans contact"]],
-  priceEb:"L’addition · FenneTech — Menu Digital",priceH2:"Simple comme <em>un ticket.</em>",
+  matchRows:[["Changer un prix","Tout réimprimer","1 clic, instantané"],["Plat épuisé","Barrer à la main","1 clic"],["Coût","Récurrent à chaque impression","Dès 833 DZD/mois"],["Options incluses","Suppléments facturés ailleurs","100 % tout inclus dès la 1re formule"],["Photos des plats","Rarement, très cher","Incluses"],["Statistiques","Aucune","Clients qui scannent, en direct"],["Hygiène","Manipulé par tous","Sans contact"]],
+  priceEb:"L’addition · FenneTech — Menu Digital",priceH2:"Des prix clairs, <em>sans surprise.</em>",
   trialLine:"Essai gratuit, 14 jours · Tout inclus",
   priceValue:"Tarif direct sans intermédiaire · Jusqu’à 2× plus accessible que les solutions classiques",
-  priceFoot:"Soit moins de 25 DZD par jour — amorti dès votre premier client. Aucune commission sur vos ventes.",
+  priceFoot:"Soit moins de 28 DZD par jour — amorti dès votre premier client. Aucune commission sur vos ventes.",
   pricePay:"Paiement facile : carte Edahabia en ligne, virement RIB (BaridiMob) ou versement CCP — toutes les coordonnées sont dans l’onglet Abonnement de votre espace.",
   recBadge:"Recommandé",tkPrefix:"FENNETECH — MENU DIGITAL · N°0",totLabel:"TOTAL",
   plans:[
-   ["Mensuel","Sans engagement, tout inclus.","900","DZD / mois","",["Menu & plats illimités","QR Code avec votre logo","12 thèmes & 4 styles d’écriture","Statistiques en direct"],"Commencer",0],
-   ["3 Mois","Idéal pour lancer la saison.","2\u202F400","DZD / 3 mois","soit 800 DZD/mois · 300 DZD offerts",["Menu & plats illimités","QR Code avec votre logo","12 thèmes & 4 styles d’écriture","Statistiques en direct"],"Choisir 3 mois",0],
-   ["Annuel","Le meilleur tarif de l’année.","8\u202F400","DZD / an","soit 700 DZD/mois · 2\u202F400 DZD offerts",["Menu & plats illimités","QR Code avec votre logo","12 thèmes & 4 styles d’écriture","Statistiques & support prioritaire"],"Choisir l’annuel",1]
+   ["Mensuel","Sans engagement, tout inclus.","1\u202F200","DZD / mois","",["Menu & plats illimités","QR Code avec votre logo","12 thèmes & 4 styles d’écriture","Statistiques en direct"],"Commencer",0],
+   ["3 Mois","Idéal pour lancer la saison.","3\u202F000","DZD / 3 mois","soit 1 000 DZD/mois · 600 DZD offerts",["Menu & plats illimités","QR Code avec votre logo","12 thèmes & 4 styles d’écriture","Statistiques en direct"],"Choisir 3 mois",0],
+   ["Annuel","Le meilleur tarif de l’année.","10\u202F000","DZD / an","soit 833 DZD/mois · 4\u202F400 DZD offerts",["Menu & plats illimités","QR Code avec votre logo","12 thèmes & 4 styles d’écriture","Statistiques & support prioritaire"],"Choisir l’annuel",1]
   ],
   faqEb:"Questions au serveur",faqH2:"On vous <em>répond.</em>",faqMore:"Une autre question ?",faqWa:"Écrivez-nous sur WhatsApp",
   faqs:[
@@ -461,17 +461,17 @@ const I18N={
   dl:[["تعديل السعر","نقرة واحدة"],["تحديد طبق كـ نفذ","نقرة واحدة"],["صور الأطباق","مشمولة"],["القوالب اللونية","12"],["أنواع الخطوط","4"],["رمز QR بشعارك","مشمول"],["عدد الزبائن الذين مسحوا الرمز","مباشر"],["بحث سريع للزبائن","مشمول"],["ترتيب الأطباق","حسب رغبتك"],["أيقونة على الشاشة الرئيسية","مشمولة"],["دعم واتساب","فريق جزائري"]],
   matchEb:"المقارنة",matchH2:"الورق <em>مقابل</em> FenneTech",
   matchHdr:["","القائمة الورقية","FenneTech"],
-  matchRows:[["تغيير السعر","إعادة طباعة الكل","نقرة واحدة، فوري"],["طبق غير متوفر","شطب بالقلم","نقرة واحدة"],["التكلفة","متكررة مع كل طباعة","ابتداءً من 700 دج/شهر"],["المزايا والرموز","تُحسب كإضافات في السوق","100% شاملة من أول باقة"],["صور الأطباق","نادراً ومكلفة جداً","مشمولة"],["الإحصائيات","لا توجد","عدد الزوار مباشرة"],["النظافة","يتداولها الجميع","بدون تلامس"]],
-  priceEb:"الأسعار · FenneTech — القائمة الرقمية",priceH2:"بسيطة <em>كالفاتورة.</em>",
+  matchRows:[["تغيير السعر","إعادة طباعة الكل","نقرة واحدة، فوري"],["طبق غير متوفر","شطب بالقلم","نقرة واحدة"],["التكلفة","متكررة مع كل طباعة","ابتداءً من 833 دج/شهر"],["المزايا والرموز","تُحسب كإضافات في السوق","100% شاملة من أول باقة"],["صور الأطباق","نادراً ومكلفة جداً","مشمولة"],["الإحصائيات","لا توجد","عدد الزوار مباشرة"],["النظافة","يتداولها الجميع","بدون تلامس"]],
+  priceEb:"الأسعار · FenneTech — القائمة الرقمية",priceH2:"أسعار واضحة، <em>بدون مفاجآت.</em>",
   trialLine:"تجربة مجانية لمدة 14 يوماً · جميع المزايا",
   priceValue:"سعر مباشر بدون وسطاء · أوفر حتى الضعف مقارنة بالحلول التقليدية في السوق",
-  priceFoot:"أي أقل من 25 دج في اليوم — تسترجع قيمته من أول زبون. بدون أي عمولة على مبيعاتك.",
+  priceFoot:"أي أقل من 28 دج في اليوم — تسترجع قيمته من أول زبون. بدون أي عمولة على مبيعاتك.",
   pricePay:"دفع سهل ومباشر: بالبطاقة الذهبية لبريد الجزائر عبر الإنترنت، أو بالتحويل إلى RIB الحساب المهني (بريدي موب)، أو بالدفع عبر CCP في مكتب البريد — جميع المعلومات متوفرة في قسم «الاشتراك» داخل حسابك.",
   recBadge:"موصى به",tkPrefix:"FENNETECH — القائمة الرقمية · رقم 0",totLabel:"المجموع",
   plans:[
-   ["شهري","بدون التزام، جميع المزايا مشمولة.","900","دج / شهر","",["قائمة وأطباق غير محدودة","رمز QR بشعارك الخاص","12 قالباً لونياً و4 خطوط","إحصائيات الزوار مباشرة"],"ابدأ الآن",0],
-   ["3 أشهر","مثالي لتجربة موسم كامل.","2\u202F400","دج / 3 أشهر","أي 800 دج/شهر · وفّر 300 دج",["قائمة وأطباق غير محدودة","رمز QR بشعارك الخاص","12 قالباً لونياً و4 خطوط","إحصائيات الزوار مباشرة"],"اختر 3 أشهر",0],
-   ["سنوي","أفضل سعر طوال السنة.","8\u202F400","دج / سنة","أي 700 دج/شهر · وفّر 2\u202F400 دج",["قائمة وأطباق غير محدودة","رمز QR بشعارك الخاص","12 قالباً لونياً و4 خطوط","إحصائيات ودعم ذو أولوية"],"اختر الباقة السنوية",1]
+   ["شهري","بدون التزام، جميع المزايا مشمولة.","1\u202F200","دج / شهر","",["قائمة وأطباق غير محدودة","رمز QR بشعارك الخاص","12 قالباً لونياً و4 خطوط","إحصائيات الزوار مباشرة"],"ابدأ الآن",0],
+   ["3 أشهر","مثالي لتجربة موسم كامل.","3\u202F000","دج / 3 أشهر","أي 1 000 دج/شهر · وفّر 600 دج",["قائمة وأطباق غير محدودة","رمز QR بشعارك الخاص","12 قالباً لونياً و4 خطوط","إحصائيات الزوار مباشرة"],"اختر 3 أشهر",0],
+   ["سنوي","أفضل سعر طوال السنة.","10\u202F000","دج / سنة","أي 833 دج/شهر · وفّر 4\u202F400 دج",["قائمة وأطباق غير محدودة","رمز QR بشعارك الخاص","12 قالباً لونياً و4 خطوط","إحصائيات ودعم ذو أولوية"],"اختر الباقة السنوية",1]
   ],
   faqEb:"أسئلة شائعة",faqH2:"نجيب على <em>استفساراتك.</em>",faqMore:"لديك سؤال آخر؟",faqWa:"راسلنا عبر واتساب",
   faqs:[
@@ -533,17 +533,17 @@ const I18N={
   dl:[["Update a price","1 click"],["Mark sold out","1 click"],["Dish photos","included"],["Color themes","12"],["Font styles","4"],["QR Code with your logo","included"],["Live scan counter","real-time"],["Guest search bar","included"],["Custom dish order","your way"],["Home screen app icon","included"],["WhatsApp support","Algerian team"]],
   matchEb:"The matchup",matchH2:"Paper <em>vs</em> FenneTech",
   matchHdr:["","Paper menu","FenneTech"],
-  matchRows:[["Change a price","Reprint everything","1 click, instant"],["Sold-out dish","Cross out by hand","1 click"],["Cost","Recurring every reprint","From 700 DZD/mo"],["Included features","Charged as add-ons elsewhere","100% all-inclusive from plan one"],["Dish photos","Rare & expensive","Included"],["Analytics","None","Live customer scans"],["Hygiene","Handled by everyone","Contactless"]],
-  priceEb:"The bill · FenneTech — Digital Menu",priceH2:"Simple as <em>a receipt.</em>",
+  matchRows:[["Change a price","Reprint everything","1 click, instant"],["Sold-out dish","Cross out by hand","1 click"],["Cost","Recurring every reprint","From 833 DZD/mo"],["Included features","Charged as add-ons elsewhere","100% all-inclusive from plan one"],["Dish photos","Rare & expensive","Included"],["Analytics","None","Live customer scans"],["Hygiene","Handled by everyone","Contactless"]],
+  priceEb:"The bill · FenneTech — Digital Menu",priceH2:"Clear pricing, <em>no surprises.</em>",
   trialLine:"Free trial, 14 days · All-inclusive",
   priceValue:"Direct pricing with no middlemen · Up to 2× more affordable than standard solutions",
-  priceFoot:"Under 25 DZD per day — pays for itself with your very first guest. Zero commission on sales.",
+  priceFoot:"Under 28 DZD per day — pays for itself with your very first guest. Zero commission on sales.",
   pricePay:"Easy payment: Edahabia card online, RIB transfer (BaridiMob), or CCP deposit at the post office — all details are available in your dashboard's Subscription tab.",
   recBadge:"Recommended",tkPrefix:"FENNETECH — DIGITAL MENU · N°0",totLabel:"TOTAL",
   plans:[
-   ["Monthly","No commitment, all features included.","900","DZD / mo","",["Unlimited menu & dishes","QR Code with your logo","12 themes & 4 font styles","Live scan analytics"],"Get started",0],
-   ["3 Months","Ideal to test a full season.","2\u202F400","DZD / 3 mos","equals 800 DZD/mo · save 300 DZD",["Unlimited menu & dishes","QR Code with your logo","12 themes & 4 font styles","Live scan analytics"],"Choose 3 months",0],
-   ["Annual","Best value all year round.","8\u202F400","DZD / yr","equals 700 DZD/mo · save 2\u202F400 DZD",["Unlimited menu & dishes","QR Code with your logo","12 themes & 4 font styles","Analytics & priority support"],"Choose Annual",1]
+   ["Monthly","No commitment, all features included.","1\u202F200","DZD / mo","",["Unlimited menu & dishes","QR Code with your logo","12 themes & 4 font styles","Live scan analytics"],"Get started",0],
+   ["3 Months","Ideal to test a full season.","3\u202F000","DZD / 3 mos","equals 1 000 DZD/mo · save 600 DZD",["Unlimited menu & dishes","QR Code with your logo","12 themes & 4 font styles","Live scan analytics"],"Choose 3 months",0],
+   ["Annual","Best value all year round.","10\u202F000","DZD / yr","equals 833 DZD/mo · save 4\u202F400 DZD",["Unlimited menu & dishes","QR Code with your logo","12 themes & 4 font styles","Analytics & priority support"],"Choose Annual",1]
   ],
   faqEb:"Ask the waiter",faqH2:"We’ve got <em>answers.</em>",faqMore:"Another question?",faqWa:"Message us on WhatsApp",
   faqs:[
@@ -569,7 +569,7 @@ const I=n=>`<svg class="i"><use href="#${n}"/></svg>`;
 function sp(n,k){
  if(document.documentElement.dir==="rtl")return;
  [...n.childNodes].forEach(c=>{
-  if(c.nodeType==3){
+  if(c.nodeType===3){
    const f=document.createDocumentFragment();
    c.textContent.split(/(\s+)/).forEach(t=>{
     if(!t.trim()){f.append(t);return}
@@ -670,22 +670,38 @@ const ba=$("#ba");let dr=0;const mv=e=>{const r=ba.getBoundingClientRect();ba.st
 ba.addEventListener("pointerdown",e=>{dr=1;ba.setPointerCapture(e.pointerId);mv(e)});ba.addEventListener("pointermove",e=>dr&&mv(e));["pointerup","pointercancel"].forEach(t=>ba.addEventListener(t,()=>dr=0));
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();const t0=performance.now();(function f(t){const k=(t-t0)/1900;if(k<1&&!dr){ba.style.setProperty("--p",50+Math.sin(k*Math.PI*2)*30*(1-k)+"%");requestAnimationFrame(f)}})(t0)}},{threshold:.6}).observe(ba);
 
-/* gestion du scroll (header intelligent + barre mobile du bas) */
-let lastY=window.pageYOffset||0;
-const hd=$("header");
-addEventListener("scroll",()=>{
- const y=Math.max(0,window.pageYOffset||document.documentElement.scrollTop);
- const diff=y-lastY;
- const nearBottom=innerHeight+y>=document.body.offsetHeight-180;
+/* gestion du scroll (header intelligent + barre mobile du bas) - VERSION CORRIGÉE */
+let lastY = Math.max(0, window.scrollY || 0);
+let ticking = false;
+const hd = $("header");
 
- if(y<=64)hd.classList.remove("hide");
- else if(diff>5)hd.classList.add("hide");
- else if(diff<-5)hd.classList.remove("hide");
+function handleScroll() {
+  const y = Math.max(0, window.scrollY || document.documentElement.scrollTop || 0);
+  const diff = y - lastY;
+  const nearBottom = innerHeight + y >= document.body.offsetHeight - 180;
 
- $("#sc").classList.toggle("on",y>600&&!nearBottom);
- if(y<900)document.documentElement.style.setProperty("--sy",y);
- lastY=y;
-},{passive:true});
+  // Seuil 12px → ignore les micro-jitters (inertie mobile, barre d'adresse…)
+  if (y <= 64) {
+    hd.classList.remove("hide");
+  } else if (diff > 12) {
+    hd.classList.add("hide");
+  } else if (diff < -12) {
+    hd.classList.remove("hide");
+  }
+
+  $("#sc").classList.toggle("on", y > 600 && !nearBottom);
+  if (y < 900) document.documentElement.style.setProperty("--sy", y);
+
+  lastY = y;
+  ticking = false;
+}
+
+addEventListener("scroll", () => {
+  if (!ticking) {
+    requestAnimationFrame(handleScroll);
+    ticking = true;
+  }
+}, { passive: true });
 
 if(matchMedia("(hover:hover)").matches)addEventListener("mousemove",e=>{if(scrollY>700)return;const f=$("#fan");f.style.setProperty("--mx",e.clientX/innerWidth-.5);f.style.setProperty("--my",e.clientY/innerHeight-.5)});
 
