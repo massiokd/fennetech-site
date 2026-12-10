@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fbf6ee">
-<title>FenneTech — Menu Digital & QR Code pour Restaurants en Algérie</title>
-<meta name="description" content="Créez le menu digital de votre restaurant en Algérie. Modifiez vos prix en temps réel et générez un QR code avec votre logo. Essai gratuit de 14 jours.">
+<title>FenneTech — Menu Digital QR Code pour Restaurants en Algérie</title>
+<link rel="canonical" href="https://fennetech.com/">
+<meta name="description" content="Menu digital et menu QR code pour restaurants, cafés et pizzerias en Algérie. Modifiez vos prix en temps réel, QR code avec votre logo. Dès 833 DZD/mois, essai gratuit 14 jours.">
 <meta name="keywords" content="menu qr algérie, menu digital restaurant, qr code menu, menu numérique algérie, logiciel restaurant">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fennetech.com/">
@@ -175,23 +176,151 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
 </style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "FenneTech — Menu Digital",
-  "operatingSystem": "Web",
-  "applicationCategory": "BusinessApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "1200",
-    "priceCurrency": "DZD"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://fennetech.com/#org",
+   "name": "FenneTech",
+   "alternateName": [
+    "Fennetech",
+    "Fenne Tech",
+    "FenneTech Menu Digital"
+   ],
+   "url": "https://fennetech.com/",
+   "logo": "https://fennetech.com/FenneTechLogo.png",
+   "email": "contact@fennetech.com",
+   "description": "Entreprise algérienne basée à Tizi Ouzou, éditrice de FenneTech — Menu Digital, une solution de menu QR code pour restaurants.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Aït Aïssa Mimoun",
+    "addressRegion": "Tizi Ouzou",
+    "postalCode": "15033",
+    "addressCountry": "DZ"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Algérie"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+213559322518",
+    "contactType": "customer support",
+    "availableLanguage": [
+     "fr",
+     "ar",
+     "en"
+    ]
+   },
+   "sameAs": []
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "ratingCount": "150"
+  {
+   "@type": "WebSite",
+   "@id": "https://fennetech.com/#website",
+   "url": "https://fennetech.com/",
+   "name": "FenneTech",
+   "alternateName": "Fennetech",
+   "publisher": {
+    "@id": "https://fennetech.com/#org"
+   },
+   "inLanguage": "fr-DZ"
   },
-  "description": "Solution de menu digital QR code pour restaurants en Algérie. Modifiez vos prix en temps réel.",
-  "url": "https://fennetech.com/"
+  {
+   "@type": "SoftwareApplication",
+   "name": "FenneTech — Menu Digital",
+   "alternateName": [
+    "Menu QR code FenneTech",
+    "Fennetech menu"
+   ],
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "url": "https://fennetech.com/",
+   "description": "Menu digital QR code pour restaurants, cafés, pizzerias et fast-foods en Algérie : prix modifiables en temps réel, plats épuisés en un clic, QR code avec logo, statistiques de scans.",
+   "publisher": {
+    "@id": "https://fennetech.com/#org"
+   },
+   "areaServed": "DZ",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Essai gratuit 14 jours",
+     "price": "0",
+     "priceCurrency": "DZD",
+     "url": "https://fennetech.com/#tarifs",
+     "description": "Sans carte bancaire"
+    },
+    {
+     "@type": "Offer",
+     "name": "Mensuel",
+     "price": "1200",
+     "priceCurrency": "DZD",
+     "url": "https://fennetech.com/#tarifs",
+     "description": "Par mois, sans engagement"
+    },
+    {
+     "@type": "Offer",
+     "name": "3 mois",
+     "price": "3000",
+     "priceCurrency": "DZD",
+     "url": "https://fennetech.com/#tarifs",
+     "description": "Pour 3 mois"
+    },
+    {
+     "@type": "Offer",
+     "name": "Annuel",
+     "price": "10000",
+     "priceCurrency": "DZD",
+     "url": "https://fennetech.com/#tarifs",
+     "description": "Par an"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Mes clients doivent-ils télécharger une application ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Ils scannent le QR code avec l’appareil photo de leur téléphone et le menu s’ouvre aussitôt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Puis-je modifier mon menu moi-même ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Depuis votre espace gérant sécurisé, vous ajoutez des plats, changez les prix, uploadez des photos ou marquez un plat épuisé, en temps réel."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien de temps pour créer mon menu ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Environ 5 minutes pour démarrer, et notre équipe vous aide sur WhatsApp si besoin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment se passe le paiement ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Très simplement, directement depuis la rubrique « Abonnement » de votre espace SaaS où toutes nos coordonnées sont affichées. Vous pouvez régler soit en ligne avec votre carte Edahabia (Algérie Poste), soit par virement vers le RIB de notre compte professionnel Algérie Poste (BaridiMob), soit par versement ou virement CCP directement au bureau de poste."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que se passe-t-il après les 14 jours d’essai ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Votre menu est temporairement désactivé. Choisissez votre durée (Mensuel, 3 Mois ou Annuel) à tout moment pour le réactiver avec toutes vos données conservées."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -308,19 +437,19 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
 <section id="fonctions" class="sec" style="padding-bottom:0"><div class="ct">
  <p class="eb" data-i18n="featEb">Tout ce qu’il faut</p>
  <h2 data-sp data-i18n-html="featH2">Pensé pour les <em>restaurateurs d’ici.</em></h2>
- <div class="cg" id="cg"></div>
+ <div class="cg" id="cg"><div class="cd rv on"><div class="ic"></div><h3>Modifications en temps réel</h3><p>Prix, rupture de stock : changez tout en 1 clic depuis votre téléphone.</p></div><div class="cd rv on"><div class="ic"></div><h3>Design personnalisable</h3><p>12 thèmes de couleurs et 4 styles d’écriture pour refléter votre ambiance.</p></div><div class="cd rv on"><div class="ic"></div><h3>Combien de clients scannent</h3><p>Aujourd’hui, cette semaine et au total : mesurez l’intérêt pour votre carte.</p></div><div class="cd rv on"><div class="ic"></div><h3>QR Code avec votre logo</h3><p>Téléchargez-le en haute qualité et imprimez-le : il est prêt pour vos tables.</p></div><div class="cd rv on"><div class="ic"></div><h3>Comme une vraie appli</h3><p>Ajoutez votre espace gérant sur l’écran d’accueil de votre téléphone, en un geste.</p></div><div class="cd rv on"><div class="ic"></div><h3>Support local</h3><p>Une équipe algérienne à votre écoute sur WhatsApp.</p></div></div>
 </div></section>
 
 <section class="sec"><div class="ct">
  <p class="eb" data-i18n="plusEb">Les petits plus</p>
  <h2 data-sp data-i18n-html="plusH2">Le détail <em>de la carte.</em></h2>
- <ul class="lst dl rv" id="dl" style="margin-top:1.6rem"></ul>
+ <ul class="lst dl rv" id="dl" style="margin-top:1.6rem"><li><b>Modifier un prix</b><i></i><u>1 clic</u></li><li><b>Plat épuisé</b><i></i><u>1 clic</u></li><li><b>Photos des plats</b><i></i><u>incluses</u></li><li><b>Thèmes de couleurs</b><i></i><u>12</u></li><li><b>Styles d’écriture</b><i></i><u>4</u></li><li><b>QR Code avec votre logo</b><i></i><u>inclus</u></li><li><b>Nombre de clients qui scannent</b><i></i><u>en direct</u></li><li><b>Recherche pour vos clients</b><i></i><u>incluse</u></li><li><b>Ordre des plats</b><i></i><u>à votre goût</u></li><li><b>Icône sur l’écran d’accueil</b><i></i><u>incluse</u></li><li><b>Support WhatsApp</b><i></i><u>équipe algérienne</u></li></ul>
 </div></section>
 
 <section class="sec"><div class="ct">
  <p class="eb" style="text-align:center" data-i18n="matchEb">Le match</p>
  <h2 data-sp style="text-align:center" data-i18n-html="matchH2">Papier <em>vs</em> FenneTech</h2>
- <div class="cmp rv" id="cmpt"></div>
+ <div class="cmp rv" id="cmpt"><div class="cr"><span></span><span>Menu papier</span><span style="color:var(--ac)">FenneTech</span></div><div class="cr"><b>Changer un prix</b><span>Tout réimprimer</span><span>1 clic, instantané</span></div><div class="cr"><b>Plat épuisé</b><span>Barrer à la main</span><span>1 clic</span></div><div class="cr"><b>Coût</b><span>Récurrent à chaque impression</span><span>Dès 833 DZD/mois</span></div><div class="cr"><b>Options incluses</b><span>Suppléments facturés ailleurs</span><span>100 % tout inclus dès la 1re formule</span></div><div class="cr"><b>Photos des plats</b><span>Rarement, très cher</span><span>Incluses</span></div><div class="cr"><b>Statistiques</b><span>Aucune</span><span>Clients qui scannent, en direct</span></div><div class="cr"><b>Hygiène</b><span>Manipulé par tous</span><span>Sans contact</span></div></div>
 </div></section>
 
 <section id="tarifs" class="sec" style="padding-top:0"><div class="ct">
@@ -328,7 +457,7 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
  <h2 data-sp data-i18n-html="priceH2">Des prix clairs, <em>sans surprise.</em></h2>
  <ul class="lst rv" style="max-width:30rem"><li><b data-i18n="trialLine">Essai gratuit, 14 jours · Tout inclus</b><i></i><u>0 DZD</u></li></ul>
  <p class="vpill rv" data-i18n="priceValue">Tarif direct sans intermédiaire · Jusqu’à 2× plus accessible que les solutions classiques</p>
- <div class="tks" id="tks"></div>
+ <div class="tks" id="tks"><div class="tk rv on"><p class="mut">FENNETECH — MENU DIGITAL · N°01</p><h3>Mensuel</h3><p class="mut">Sans engagement, tout inclus.</p><div class="da"></div><ul><li>Menu & plats illimités</li><li>QR Code avec votre logo</li><li>12 thèmes & 4 styles d’écriture</li><li>Statistiques en direct</li></ul><div class="da"></div><div class="tot"><span>TOTAL</span><b>1 200</b></div><p class="mut" style="text-align:end">DZD / mois</p><a href="https://menu.fennetech.com/register.php" class="btn b2">Commencer</a></div><div class="tk rv on"><p class="mut">FENNETECH — MENU DIGITAL · N°02</p><h3>3 Mois</h3><p class="mut">Idéal pour lancer la saison.</p><div class="da"></div><ul><li>Menu & plats illimités</li><li>QR Code avec votre logo</li><li>12 thèmes & 4 styles d’écriture</li><li>Statistiques en direct</li></ul><div class="da"></div><div class="tot"><span>TOTAL</span><b>3 000</b></div><p class="mut" style="text-align:end">DZD / 3 mois<br>soit 1 000 DZD/mois · 600 DZD offerts</p><a href="https://menu.fennetech.com/register.php" class="btn b2">Choisir 3 mois</a></div><div class="tk rv on hot"><span class="rb">Recommandé</span><p class="mut">FENNETECH — MENU DIGITAL · N°03</p><h3>Annuel</h3><p class="mut">Le meilleur tarif de l’année.</p><div class="da"></div><ul><li>Menu & plats illimités</li><li>QR Code avec votre logo</li><li>12 thèmes & 4 styles d’écriture</li><li>Statistiques & support prioritaire</li></ul><div class="da"></div><div class="tot"><span>TOTAL</span><b>10 000</b></div><p class="mut" style="text-align:end">DZD / an<br>soit 833 DZD/mois · 4 400 DZD offerts</p><a href="https://menu.fennetech.com/register.php" class="btn b1">Choisir l’annuel</a></div></div>
  <p class="pfoot rv" data-i18n="priceFoot">Soit moins de 28 DZD par jour — amorti dès votre premier client. Aucune commission sur vos ventes.</p>
  <p class="ppay rv" data-i18n="pricePay">Paiement facile : carte Edahabia en ligne, virement RIB (BaridiMob) ou versement CCP — toutes les coordonnées sont dans l’onglet Abonnement de votre espace.</p>
 </div></section>
@@ -339,7 +468,7 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
   <h2 data-sp data-i18n-html="faqH2">On vous <em>répond.</em></h2>
   <p class="mut"><span data-i18n="faqMore">Une autre question ?</span> <a href="https://wa.me/213559322518" style="color:var(--ac);font-weight:800" data-i18n="faqWa">Écrivez-nous sur WhatsApp</a>.</p>
  </div>
- <div id="fq"></div>
+ <div id="fq"><details class="q rv on"><summary>Mes clients doivent-ils télécharger une application ?</summary><p>Non. Ils scannent le QR code avec l’appareil photo de leur téléphone et le menu s’ouvre aussitôt.</p></details><details class="q rv on"><summary>Puis-je modifier mon menu moi-même ?</summary><p>Oui. Depuis votre espace gérant sécurisé, vous ajoutez des plats, changez les prix, uploadez des photos ou marquez un plat épuisé, en temps réel.</p></details><details class="q rv on"><summary>Combien de temps pour créer mon menu ?</summary><p>Environ 5 minutes pour démarrer, et notre équipe vous aide sur WhatsApp si besoin.</p></details><details class="q rv on"><summary>Comment se passe le paiement ?</summary><p>Très simplement, directement depuis la rubrique « Abonnement » de votre espace SaaS où toutes nos coordonnées sont affichées. Vous pouvez régler soit en ligne avec votre carte Edahabia (Algérie Poste), soit par virement vers le RIB de notre compte professionnel Algérie Poste (BaridiMob), soit par versement ou virement CCP directement au bureau de poste.</p></details><details class="q rv on"><summary>Que se passe-t-il après les 14 jours d’essai ?</summary><p>Votre menu est temporairement désactivé. Choisissez votre durée (Mensuel, 3 Mois ou Annuel) à tout moment pour le réactiver avec toutes vos données conservées.</p></details></div>
 </div></section>
 
 <section><div class="ct"><div class="band rv">
@@ -352,7 +481,7 @@ footer{background:#120c09;color:#d8cdc6;padding:4rem 0 6.5rem;margin-top:5rem}.f
 
 <footer><div class="ct"><div class="fg">
  <div><img src="FenneTechLogo.png" alt="FenneTech" width="140" height="40" onerror="this.outerHTML='<b style=&quot;font-size:1.4rem;display:block;margin-bottom:1rem&quot;>FenneTech</b>'">
-  <p style="max-width:24rem;opacity:.8" data-i18n-html="footDesc">L’innovation digitale au service des entreprises algériennes. <b>FenneTech — Menu Digital</b> est notre solution pour digitaliser la restauration en Algérie.</p>
+  <p style="max-width:24rem;opacity:.8" data-i18n-html="footDesc">FenneTech (parfois écrit Fennetech) est une entreprise algérienne basée à Tizi Ouzou. <b>FenneTech — Menu Digital</b> est notre menu QR code pour restaurants, cafés et pizzerias partout en Algérie.</p>
   <p style="margin-top:1.2rem"><a href="https://wa.me/213559322518" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg> WhatsApp</a> &nbsp; <a href="mailto:contact@fennetech.com"><svg class="i"><use href="#mail"/></svg> Email</a></p></div>
  <div><h4 data-i18n="footProd">Produit</h4><ul><li><a href="#gestes" data-i18n="footGestes">Trois gestes</a></li><li><a href="#tarifs" data-i18n="navPrice">Tarifs</a></li><li><a href="https://menu.fennetech.com/menu.php?slug=le-comptoir-algerien" target="_blank" rel="noopener" data-i18n="heroBtn2">Voir une démo</a></li></ul></div>
  <div><h4 data-i18n="footAcc">Accès</h4><ul><li><a href="https://menu.fennetech.com/register.php" data-i18n="footReg">Créer un compte</a></li><li><a href="https://menu.fennetech.com/login.php" data-i18n="footLog">Espace Gérant</a></li><li><a href="https://menu.fennetech.com/forgot_password.php" data-i18n="footPwd">Mot de passe oublié</a></li></ul></div>
@@ -367,8 +496,8 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],fm=
 const I18N={
  fr:{
   dir:"ltr",
-  title:"FenneTech — Menu Digital : le Menu QR Code pour les Restaurants Algériens",
-  metaDesc:"FenneTech — Menu Digital : créez votre menu digital par QR code en 5 minutes. Modifiez vos prix en temps réel, suivez combien de clients scannent votre menu et offrez une expérience moderne à vos clients. Fait en Algérie.",
+  title:"FenneTech — Menu Digital QR Code pour Restaurants en Algérie",
+  metaDesc:"Menu digital et menu QR code pour restaurants, cafés et pizzerias en Algérie. Modifiez vos prix en temps réel, QR code avec votre logo. Dès 833 DZD/mois, essai gratuit 14 jours.",
   logoSub:"Menu Digital",
   navWhy:"Pourquoi",navTry:"Essayer",navHow:"Usage",navThemes:"Thèmes",navPrice:"Tarifs",navFaq:"FAQ",navCta:"Essai gratuit",
   heroBadge:"La solution n°1 en Algérie",
@@ -433,7 +562,7 @@ const I18N={
    ["Que se passe-t-il après les 14 jours d’essai ?","Votre menu est temporairement désactivé. Choisissez votre durée (Mensuel, 3 Mois ou Annuel) à tout moment pour le réactiver avec toutes vos données conservées."]
   ],
   bandEb:"FenneTech — Menu Digital",bandH2:"Une table. Un QR code. <em>Terminé.</em>",bandP:"14 jours gratuits, sans carte bancaire. Fini les menus réimprimés.",bandBtn:"Créer mon menu gratuitement",
-  footDesc:`L’innovation digitale au service des entreprises algériennes. <b>FenneTech — Menu Digital</b> est notre solution pour digitaliser la restauration en Algérie.`,
+  footDesc:`FenneTech (parfois écrit Fennetech) est une entreprise algérienne basée à Tizi Ouzou. <b>FenneTech — Menu Digital</b> est notre menu QR code pour restaurants, cafés et pizzerias partout en Algérie.`,
   footProd:"Produit",footGestes:"Trois gestes",footAcc:"Accès",footReg:"Créer un compte",footLog:"Espace Gérant",footPwd:"Mot de passe oublié",
   footCopy:"© 2026 FenneTech. Tous droits réservés.",footMade:"Conçu avec soin en Algérie",stickyBtn:"Essai gratuit 14 jours"
  },

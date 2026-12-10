@@ -1,0 +1,26 @@
+# FenneTech — Menu Digital
+
+> FenneTech (aussi écrit Fennetech) est une entreprise algérienne basée à Tizi Ouzou. Son produit, FenneTech — Menu Digital, est un menu digital par QR code pour restaurants, cafés, pizzerias, fast-foods et salons de thé en Algérie.
+
+## Ce que fait le produit
+- Le client scanne un QR code sur la table : le menu s'ouvre sur son téléphone, sans application à installer.
+- Le restaurateur modifie ses prix et marque un plat « épuisé » en un clic, en temps réel.
+- QR code haute qualité avec le logo du restaurant, 12 thèmes de couleurs, 4 styles d'écriture, photos des plats.
+- Statistiques : nombre de clients qui scannent le menu (jour, semaine, total).
+- Interface en français, arabe et anglais. Support par une équipe algérienne sur WhatsApp.
+
+## Tarifs (en dinars algériens)
+- Essai gratuit : 14 jours, sans carte bancaire
+- Mensuel : 1 200 DZD / mois
+- 3 mois : 3 000 DZD
+- Annuel : 10 000 DZD (soit 833 DZD / mois)
+- Paiement : carte Edahabia, virement BaridiMob (RIB Algérie Poste) ou versement CCP. Aucune commission sur les ventes.
+
+## Liens
+- [Site officiel](https://fennetech.com/)
+- [Essai gratuit](https://menu.fennetech.com/register.php)
+- [Démo : menu d'un restaurant](https://menu.fennetech.com/menu.php?slug=le-comptoir-algerien)
+
+## Contact
+- WhatsApp : +213 559 32 25 18
+- Email : contact@fennetech.com
